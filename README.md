@@ -68,3 +68,7 @@ Cached text features:
 ```text
 cached_features/
 ```
+## Contributors
+
+- **Xiaolu Xu** – Methodology, original draft, model development
+- **Jingyi Zhou** – Data processing, experiment implementation
